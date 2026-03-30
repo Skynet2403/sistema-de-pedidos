@@ -1,0 +1,145 @@
+Date: 13/1/2025
+Time: 14:53
+Phone Number: +524791015032
+Message: Resumen de pedidos:Producto: Jitomate, Cantidad: 2Total de productos: 2.0
+--------------------
+Date: 13/1/2025
+Time: 14:54
+Phone Number: +524791015032
+Message: Resumen de pedidos:Producto: Jitomate, Cantidad: 2Total de productos: 2.0
+--------------------
+Date: 13/1/2025
+Time: 14:54
+Phone Number: +524791015032
+Message: Resumen de pedidos:Producto: Jitomate, Cantidad: 2Total de productos: 2.0
+--------------------
+Date: 13/1/2025
+Time: 14:54
+Phone Number: +524791015032
+Message: Resumen de pedidos:Producto: Jitomate, Cantidad: 2Total de productos: 2.0
+--------------------
+Date: 13/1/2025
+Time: 14:58
+Phone Number: +524791015032
+Message: Resumen de pedidos:Producto: Zanahoria, Cantidad: 2Producto: Jitomate, Cantidad: 2Producto: Mango, Cantidad: 3Producto: Manzana, Cantidad: 5Producto: Piña, Cantidad: 1Producto: Zanahoria, Cantidad: 4Producto: Jitomate, Cantidad: 10Producto: Aguacate hass, Cantidad: 3Producto: Naranja, Cantidad: 7Producto: Durazno, Cantidad: 6Producto: Plátano macho, Cantidad: 1Producto: Papas, Cantidad: 8Producto: Manzana, Cantidad: 12Producto: Pepino, Cantidad: 3Producto: Espinaca, Cantidad: 3Producto: Jitomate, Cantidad: 15Producto: Lechuga, Cantidad: 4Producto: Elote, Cantidad: 6Total de productos: 95.0
+--------------------
+Date: 13/1/2025
+Time: 15:5
+Phone Number: +524791015032
+Message: Resumen de pedidos:Producto: Manzana, Cantidad: 5.0Total de productos: 5.0
+--------------------
+Date: 13/1/2025
+Time: 15:6
+Phone Number: +524791015032
+Message: Resumen de pedidos:Producto: Zanahoria, Cantidad: 6.0Producto: Jitomate, Cantidad: 27.0Producto: Mango, Cantidad: 3.0Producto: Manzana, Cantidad: 17.0Producto: Piña, Cantidad: 1.0Producto: Aguacate hass, Cantidad: 3.0Producto: Naranja, Cantidad: 7.0Producto: Durazno, Cantidad: 6.0Producto: Plátano macho, Cantidad: 1.0Producto: Papas, Cantidad: 8.0Producto: Pepino, Cantidad: 3.0Producto: Espinaca, Cantidad: 3.0Producto: Lechuga, Cantidad: 4.0Producto: Elote, Cantidad: 6.0Total de productos: 95.0
+--------------------
+Date: 13/1/2025
+Time: 15:8
+Phone Number: +524791015032
+Message: Resumen de pedidos:6.0 Zanahoria27.0 Jitomate3.0 Mango17.0 Manzana1.0 Piña3.0 Aguacate hass7.0 Naranja6.0 Durazno1.0 Plátano macho8.0 Papas3.0 Pepino3.0 Espinaca4.0 Lechuga6.0 EloteTotal de productos: 95.0
+--------------------
+Date: 13/1/2025
+Time: 15:15
+Phone Number: +524791015032
+Message: Resumen de pedidos:6 Zanahoria27 Jitomate3 Mango17 Manzana1 Piña3 Aguacate hass7 Naranja6 Durazno1 Plátano macho8 Papas3 Pepino3 Espinaca4 Lechuga6 EloteTotal de productos: 95
+--------------------
+Date: 13/1/2025
+Time: 15:17
+Phone Number: +524791015032
+Message: Resumen de pedidos:6 Zanahoria2 JitomateTotal de productos: 8
+--------------------
+Date: 13/1/2025
+Time: 15:24
+Phone Number: +524791015032
+Message: Resumen de pedidos:10 jitomate3 aguacate7 naranja6 duraznoTotal de productos: 26
+--------------------
+Date: 14/1/2025
+Time: 11:33
+Phone Number: +524791015032
+Message: Resumen de pedidos:25 Zanahoria13 Apio1 Aguacate13 ManzanaTotal de productos: 52
+--------------------
+Date: 14/1/2025
+Time: 11:34
+Phone Number: +524791015032
+Message: Resumen de pedidos:25 Zanahoria13 Apio1 Aguacate13 ManzanaTotal de productos: 52
+--------------------
+Date: 22/1/2025
+Time: 17:35
+Phone Number: +524791015032
+Message: Resumen de pedidos:27 Manzana15 Pera14 Plátano6 Manzana Gala2 Plátano Maduro1 Manzana Fuji2 Pera VerdeTotal de productos: 67
+--------------------
+Date: 22/1/2025
+Time: 21:18
+Phone Number: +524791015032
+Message: Resumen de pedidos:27 Manzana15 Pera14 Plátano6 Manzana Gala2 Plátano Maduro1 Manzana Fuji2 Pera VerdeTotal de productos: 67
+--------------------
+Date: 22/1/2025
+Time: 21:20
+Phone Number: +524791015032
+Message: Resumen de pedidos:27 Manzana15 Pera14 Plátano6 Manzana Gala2 Plátano Maduro1 Manzana Fuji2 Pera VerdeTotal de productos: 67
+--------------------
+Date: 22/1/2025
+Time: 21:30
+Phone Number: +524791015032
+Message: Resumen de pedidos:27 Manzana15 Pera14 Plátano6 Manzana Gala2 Plátano Maduro1 Manzana Fuji2 Pera VerdeTotal de productos: 67
+--------------------
+Date: 24/1/2025
+Time: 11:42
+Phone Number: +524791015032
+Message: Resumen de pedidos:77 Manzana30 Pera28 Plátano12 Manzana Gala4 Plátano Maduro2 Manzana Fuji4 Pera Verde25 Zanahoria125 Apio1 Aguacate952 Coliflor30 Lechuga Italiana11 Lechuga Española30 Berro25 Cenizo8 Epazote6 Verdolaga17 Sangría35 Repollo2 Papa Cambray2 Brócoli26 Té16 Papa Orejona1 Papa Morada4 Albahaca23 Perejil30 Espinaca3 Rábano5 Col Morada4 Romero1 Ruda1 Huazontle40 Betabel11 Manzanilla5 Vaina1 Menta2 Tomillo5 AcelgaTotal de productos: 1604
+--------------------
+Date: 24/1/2025
+Time: 11:44
+Phone Number: +523521173965
+Message: Resumen de pedidos:952 Coliflor106 Apio30 Italiana11 Pares2 Yerbabuena25 Cenizo8 Epazote6 Verdolaga17 Sangría35 Repollo2 Cambray2 Brócoli26 Té14 Orejona6 Morado4 Albahaca23 Perejil2 Orejonas30 Espinaca3 Rábano8 Hierbabuena20 Berro4 Romero1 Ruda1 Huazontle40 Betabel11 Manzanilla5 Vainas1 Menta2 Tomillo5 Acelga6 ApiosTotal de productos: 1408
+--------------------
+Date: 30/1/2025
+Time: 21:12
+Phone Number: +524791015032
+Message: Resumen de pedidos:2 Tomillo1 ItalianaTotal de productos: 3
+--------------------
+Date: 30/1/2025
+Time: 21:16
+Phone Number: +524791015032
+Message: Resumen de pedidos:952 Coliflor106 Apio30 Italiana11 Pares10 Hierba25 Cenizo8 Epazote6 Verdolaga17 Sangría35 Repollo2 Cambray2 Brócoli26 Té14 Orejona1 Morado4 Albahaca23 Perejil2 Orejonas30 Espinaca3 Rábano5 Col Morado20 Berro4 Romero1 Ruda1 Huazontle40 Betabel11 Manzanilla5 Vaina1 Menta2 Tomillo5 Acelga6 ApiosTotal de productos: 1408
+--------------------
+Date: 30/1/2025
+Time: 21:22
+Phone Number: +524791015032
+Message: Resumen de pedidos:5 Acelga4 Albahaca112 Apio20 Berro40 Betabel2 Brócoli25 Cenizo16 Chirimoya5 Col Morada952 Coliflor8 Epazote30 Espinaca10 Hierbabuena1 Huazontle30 Lechuga Italiana11 Manzanilla1 Menta1 Mora2 Papa Cambray11 Pera23 Perejil35 Repollo4 Romero1 Ruda3 Rábano17 Sandía2 Tomillo26 Té5 Vainas6 VerdolagaTotal de productos: 1408
+--------------------
+Date: 8/2/2025
+Time: 23:13
+Phone Number: +524791015032
+Message: Resumen de pedidos:2 Albahaca25 Apio2 Arveja1 Berenjena1 Berro1 Betabel1 Calabaza Bola1 Calabaza Larga1 Caloros1 Cenizo1 Chicorias2 Col Morado150 Coliflor1 Colinabo1 Cúrcuma1 Epazote10 Espinaca5 Haba1 Habanero1 Hierbas1 Hoja De Olor2 Hoja Santa2 Huazontle1 Húngaro1 Italiana1 Jalapeño1 Jengibre4 Manzanilla1 Manzano1 Menta1 Morron Surtido1 Nabo10 Nopal1 Orejona3 Papalo20 Papita Cambray5 Pares10 Perejil1 Plátano1 Poblanos1 Poro1 Repollo1 Romero1 Ruda3 Rábano1 Sangría1 Serrano25 Tés1 Vainas1 Verdolaga3 Yuca5 ZetasTotal de productos: 321
+--------------------
+Date: 25/3/2025
+Time: 21:52
+Phone Number: +524791015032
+Message: Resumen de pedidos:1 ManzanoTotal de productos: 1
+--------------------
+Date: 25/3/2025
+Time: 21:55
+Phone Number: +524791015032
+Message: Resumen de pedidos:1 MentaTotal de productos: 1
+--------------------
+Date: 25/3/2025
+Time: 21:58
+Phone Number: +524791015032
+Message: Resumen de pedidos:1 Hoja De OlorTotal de productos: 1
+--------------------
+Date: 25/3/2025
+Time: 22:3
+Phone Number: +524791015032
+Message: Resumen de pedidos:2 Albahaca25 Apio1 Arpilla Ejote1 Berenjena1 Berro1 Betabel1 Calabaza Bola1 Calabaza Larga1 Caloros1 Cenizo1 Chicharo1 Chicorias2 Col Morado150 Coliflor1 Colinavo1 Cúrcuma1 Epazote10 Espinaca5 Haba1 Habanero1 Hierbas2 Hoja Santa2 Huazontle1 Húngaro1 Italiana1 Jalapeño1 Jengibre4 Manzanilla1 Manzano1 Menta1 Morron Surtido1 Navo10 Nopal1 Orejona3 Papalo20 Papita Cambray5 Pares10 Perejil1 Plátano1 Poblanos1 Poro1 Repollo1 Romero1 Ruda3 Rábano1 Sangría1 Serrano25 Tés1 Vainas1 Verdolaga3 Yuca5 ZetasTotal de productos: 320
+--------------------
+Date: 21/7/2025
+Time: 22:43
+Phone Number: +524791015032
+Message: Resumen de pedidos:2 Albahaca25 Apio1 Arpilla Ejote1 Berenjena1 Berro1 Betabel1 Calabaza Bola1 Calabaza Larga1 Caloros1 Cenizo1 Chicharo1 Chicorias2 Col Morado150 Coliflor1 Colinavo1 Cúrcuma1 Epazote10 Espinaca5 Haba1 Habanero1 Hierbas1 Hoja De Olor2 Hoja Santa2 Huazontle1 Húngaro1 Italiana1 Jalapeño1 Jengibre4 Manzanilla1 Manzano1 Menta1 Morron Surtido1 Navo10 Nopal1 Orejona3 Papalo20 Papita Cambray5 Pares10 Perejil1 Plátano1 Poblanos1 Poro1 Repollo1 Romero1 Ruda3 Rábano1 Sangría1 Serrano25 Tés1 Vainas1 Verdolaga3 Yuca5 ZetasTotal de productos: 321
+--------------------
+Date: 27/7/2025
+Time: 10:25
+Phone Number: +524791015032
+Message: Resumen de pedidos:2 Albahaca25 Apio1 Arpilla Ejote1 Berenjena1 Berro1 Betabel1 Calabaza Bola1 Calabaza Larga1 Caloros1 Cenizo1 Chicharo1 Chicorias2 Col Morado150 Coliflor1 Colinavo1 Cúrcuma1 Epazote10 Espinaca5 Haba1 Habanero1 Hierbas1 Hoja De Olor2 Hoja Santa2 Huazontle1 Húngaro1 Italiana1 Jalapeño1 Jengibre4 Manzanilla1 Manzano1 Menta1 Morron Surtido1 Navo10 Nopal1 Orejona3 Papalo20 Papita Cambray5 Pares10 Perejil1 Plátano1 Poblanos1 Poro1 Repollo1 Romero1 Ruda3 Rábano1 Sangría1 Serrano25 Tés1 Vainas1 Verdolaga3 Yuca5 ZetasTotal de productos: 321
+--------------------
